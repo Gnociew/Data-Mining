@@ -1,0 +1,9 @@
+{"time":"2025-03-30T19:44:08.323434+08:00","level":"INFO","msg":"using version","core version":"0.19.1"}
+{"time":"2025-03-30T19:44:08.323475+08:00","level":"INFO","msg":"created symlink","path":"/Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194408-58zmpc0i/logs/debug-core.log"}
+{"time":"2025-03-30T19:44:08.432406+08:00","level":"INFO","msg":"created new stream","id":"58zmpc0i"}
+{"time":"2025-03-30T19:44:08.432437+08:00","level":"INFO","msg":"stream: started","id":"58zmpc0i"}
+{"time":"2025-03-30T19:44:08.432485+08:00","level":"INFO","msg":"handler: started","stream_id":"58zmpc0i"}
+{"time":"2025-03-30T19:44:08.432623+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"58zmpc0i"}
+{"time":"2025-03-30T19:44:08.432625+08:00","level":"INFO","msg":"sender: started","stream_id":"58zmpc0i"}
+{"time":"2025-03-30T19:44:09.202429+08:00","level":"ERROR","msg":"HTTP error","status":403,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-03-30T19:44:09.203303+08:00","level":"ERROR","msg":"sender: upsertRun:","error":"failed to upsert bucket: returned error 403 Forbidden: {\"errors\":[{\"message\":\"permission denied\",\"path\":[\"upsertBucket\"],\"extensions\":{\"code\":\"PERMISSION_ERROR\"}}],\"data\":{\"upsertBucket\":null}}"}

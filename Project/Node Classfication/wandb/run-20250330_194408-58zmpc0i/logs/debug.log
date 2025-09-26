@@ -1,0 +1,53 @@
+2025-03-30 19:44:08,302 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Current SDK version is 0.19.1
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Configure stats pid to 75344
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/.config/wandb/settings
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/settings
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Loading settings from environment variables
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_init.py:_log_setup():528] Logging user logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194408-58zmpc0i/logs/debug.log
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_init.py:_log_setup():529] Logging internal logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194408-58zmpc0i/logs/debug-internal.log
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_init.py:_jupyter_setup():474] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x1235fae10>
+2025-03-30 19:44:08,303 INFO    MainThread:75344 [wandb_init.py:init():644] calling init triggers
+2025-03-30 19:44:08,304 INFO    MainThread:75344 [wandb_init.py:init():650] wandb.init called with sweep_config: {}
+config: {}
+2025-03-30 19:44:08,304 INFO    MainThread:75344 [wandb_init.py:init():680] starting backend
+2025-03-30 19:44:08,304 INFO    MainThread:75344 [wandb_init.py:init():684] sending inform_init request
+2025-03-30 19:44:08,320 INFO    MainThread:75344 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2025-03-30 19:44:08,320 INFO    MainThread:75344 [wandb_init.py:init():697] backend started and connected
+2025-03-30 19:44:08,322 INFO    MainThread:75344 [wandb_run.py:_label_probe_notebook():1222] probe notebook
+2025-03-30 19:44:08,322 INFO    MainThread:75344 [wandb_run.py:_label_probe_notebook():1232] Unable to probe notebook: Expecting value: line 1 column 1 (char 0)
+2025-03-30 19:44:08,322 INFO    MainThread:75344 [wandb_init.py:init():790] updated telemetry
+2025-03-30 19:44:08,322 INFO    MainThread:75344 [wandb_init.py:init():822] communicating run to backend with 90.0 second timeout
+2025-03-30 19:44:09,204 ERROR   MainThread:75344 [wandb_init.py:init():849] encountered error: failed to upsert bucket: returned error 403 Forbidden: {"errors":[{"message":"permission denied","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}],"data":{"upsertBucket":null}}
+2025-03-30 19:44:09,204 ERROR   MainThread:75344 [wandb_init.py:init():1308] error in wandb.init()
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 1298, in init
+    return wi.init()
+           ^^^^^^^^^
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 855, in init
+    raise error
+wandb.errors.errors.CommError: failed to upsert bucket: returned error 403 Forbidden: {"errors":[{"message":"permission denied","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}],"data":{"upsertBucket":null}}
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Current SDK version is 0.19.1
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Configure stats pid to 75344
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/.config/wandb/settings
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/settings
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_setup.py:_flush():68] Loading settings from environment variables
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_init.py:_log_setup():528] Logging user logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194425-uvat98th/logs/debug.log
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_init.py:_log_setup():529] Logging internal logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194425-uvat98th/logs/debug-internal.log
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_init.py:init():644] calling init triggers
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_init.py:init():650] wandb.init called with sweep_config: {}
+config: {}
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_init.py:init():680] starting backend
+2025-03-30 19:44:25,623 INFO    MainThread:75344 [wandb_init.py:init():684] sending inform_init request
+2025-03-30 19:44:25,624 INFO    MainThread:75344 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn,fork,forkserver, using: spawn
+2025-03-30 19:44:25,625 INFO    MainThread:75344 [wandb_init.py:init():697] backend started and connected
+2025-03-30 19:44:25,626 INFO    MainThread:75344 [wandb_run.py:_label_probe_notebook():1222] probe notebook
+2025-03-30 19:44:25,626 INFO    MainThread:75344 [wandb_run.py:_label_probe_notebook():1232] Unable to probe notebook: Expecting value: line 1 column 1 (char 0)
+2025-03-30 19:44:25,626 INFO    MainThread:75344 [wandb_init.py:init():790] updated telemetry
+2025-03-30 19:44:25,627 INFO    MainThread:75344 [wandb_init.py:init():822] communicating run to backend with 90.0 second timeout
+2025-03-30 19:44:26,651 INFO    MainThread:75344 [wandb_init.py:init():874] starting run threads in backend
+2025-03-30 19:44:56,869 INFO    MainThread:75344 [wandb_run.py:_console_start():2374] atexit reg
+2025-03-30 19:44:56,869 INFO    MainThread:75344 [wandb_run.py:_redirect():2224] redirect: wrap_raw
+2025-03-30 19:44:56,869 INFO    MainThread:75344 [wandb_run.py:_redirect():2289] Wrapping output streams.
+2025-03-30 19:44:56,869 WARNING MsgRouterThr:75344 [router.py:message_loop():75] message_loop has been closed
+2025-03-30 19:44:56,870 INFO    MainThread:75344 [wandb_run.py:_redirect():2314] Redirects installed.
+2025-03-30 19:44:56,871 INFO    MainThread:75344 [wandb_init.py:init():916] run started, returning control to user process

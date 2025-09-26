@@ -1,0 +1,8 @@
+{"time":"2025-03-30T19:44:25.626329+08:00","level":"INFO","msg":"using version","core version":"0.19.1"}
+{"time":"2025-03-30T19:44:25.626418+08:00","level":"INFO","msg":"created symlink","path":"/Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194425-uvat98th/logs/debug-core.log"}
+{"time":"2025-03-30T19:44:25.735655+08:00","level":"INFO","msg":"created new stream","id":"uvat98th"}
+{"time":"2025-03-30T19:44:25.735685+08:00","level":"INFO","msg":"stream: started","id":"uvat98th"}
+{"time":"2025-03-30T19:44:25.735696+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"uvat98th"}
+{"time":"2025-03-30T19:44:25.735704+08:00","level":"INFO","msg":"sender: started","stream_id":"uvat98th"}
+{"time":"2025-03-30T19:44:25.735728+08:00","level":"INFO","msg":"handler: started","stream_id":"uvat98th"}
+{"time":"2025-03-30T19:44:26.655424+08:00","level":"INFO","msg":"Starting system monitor"}

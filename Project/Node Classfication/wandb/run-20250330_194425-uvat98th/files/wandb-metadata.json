@@ -1,0 +1,39 @@
+{
+  "os": "macOS-15.3.2-arm64-arm-64bit",
+  "python": "CPython 3.11.10",
+  "startedAt": "2025-03-30T11:44:25.625302Z",
+  "program": "/Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/1.ipynb",
+  "codePath": "1.ipynb",
+  "root": "/Users/gnociew/我爱学习/数据挖掘/Lab/Lab2",
+  "host": "WeicongdeMacBook-Air.local",
+  "executable": "/opt/anaconda3/envs/aiRelated/bin/python",
+  "codePathLocal": "1.ipynb",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "494384795648",
+      "used": "182626983936"
+    },
+    "/System/Volumes/Data": {
+      "total": "494384795648",
+      "used": "182626983936"
+    }
+  },
+  "memory": {
+    "total": "25769803776"
+  },
+  "cpu": {
+    "count": 8,
+    "countLogical": 8
+  },
+  "apple": {
+    "name": "Apple M3",
+    "ecpuCores": 4,
+    "pcpuCores": 4,
+    "gpuCores": 10,
+    "memoryGb": 24,
+    "swapTotalBytes": "3221225472",
+    "ramTotalBytes": "25769803776"
+  }
+}

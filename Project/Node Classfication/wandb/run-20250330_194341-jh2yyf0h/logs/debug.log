@@ -1,0 +1,62 @@
+2025-03-30 19:43:41,209 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Current SDK version is 0.19.1
+2025-03-30 19:43:41,210 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Configure stats pid to 37741
+2025-03-30 19:43:41,210 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/.config/wandb/settings
+2025-03-30 19:43:41,211 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/settings
+2025-03-30 19:43:41,211 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Loading settings from environment variables
+2025-03-30 19:43:41,211 INFO    MainThread:37741 [wandb_init.py:_log_setup():528] Logging user logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194341-jh2yyf0h/logs/debug.log
+2025-03-30 19:43:41,211 INFO    MainThread:37741 [wandb_init.py:_log_setup():529] Logging internal logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194341-jh2yyf0h/logs/debug-internal.log
+2025-03-30 19:43:41,211 INFO    MainThread:37741 [wandb_init.py:init():644] calling init triggers
+2025-03-30 19:43:41,211 INFO    MainThread:37741 [wandb_init.py:init():650] wandb.init called with sweep_config: {}
+config: {}
+2025-03-30 19:43:41,211 INFO    MainThread:37741 [wandb_init.py:init():680] starting backend
+2025-03-30 19:43:41,212 INFO    MainThread:37741 [wandb_init.py:init():684] sending inform_init request
+2025-03-30 19:43:41,214 ERROR   MainThread:37741 [wandb_init.py:init():1308] error in wandb.init()
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 1298, in init
+    return wi.init()
+           ^^^^^^^^^
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 685, in init
+    service.inform_init(
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/service_connection.py", line 144, in inform_init
+    self._client.send(inform_init=request)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 212, in send
+    self.send_server_request(server_req)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 154, in send_server_request
+    self._send_message(msg)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 151, in _send_message
+    self._sendall_with_error_handle(header + data)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 130, in _sendall_with_error_handle
+    sent = self._sock.send(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+2025-03-30 19:45:44,975 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Current SDK version is 0.19.1
+2025-03-30 19:45:44,976 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Configure stats pid to 37741
+2025-03-30 19:45:44,976 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/.config/wandb/settings
+2025-03-30 19:45:44,976 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Loading settings from /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/settings
+2025-03-30 19:45:44,976 INFO    MainThread:37741 [wandb_setup.py:_flush():68] Loading settings from environment variables
+2025-03-30 19:45:44,976 INFO    MainThread:37741 [wandb_init.py:_log_setup():528] Logging user logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194544-9qk4dlbl/logs/debug.log
+2025-03-30 19:45:44,977 INFO    MainThread:37741 [wandb_init.py:_log_setup():529] Logging internal logs to /Users/gnociew/我爱学习/数据挖掘/Lab/Lab2/wandb/run-20250330_194544-9qk4dlbl/logs/debug-internal.log
+2025-03-30 19:45:44,977 INFO    MainThread:37741 [wandb_init.py:init():644] calling init triggers
+2025-03-30 19:45:44,977 INFO    MainThread:37741 [wandb_init.py:init():650] wandb.init called with sweep_config: {}
+config: {'learning_rate': 0.001, 'epochs': 100, 'batch_size': 64, 'weight_decay': 0.0005, 'num_heads': 8, 'hidden_dim': 128, 'dropout': 0.6, 'seed': 622}
+2025-03-30 19:45:44,977 INFO    MainThread:37741 [wandb_init.py:init():680] starting backend
+2025-03-30 19:45:44,977 INFO    MainThread:37741 [wandb_init.py:init():684] sending inform_init request
+2025-03-30 19:45:44,978 ERROR   MainThread:37741 [wandb_init.py:init():1308] error in wandb.init()
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 1298, in init
+    return wi.init()
+           ^^^^^^^^^
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 685, in init
+    service.inform_init(
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/service_connection.py", line 144, in inform_init
+    self._client.send(inform_init=request)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 212, in send
+    self.send_server_request(server_req)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 154, in send_server_request
+    self._send_message(msg)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 151, in _send_message
+    self._sendall_with_error_handle(header + data)
+  File "/opt/anaconda3/envs/aiRelated/lib/python3.11/site-packages/wandb/sdk/lib/sock_client.py", line 130, in _sendall_with_error_handle
+    sent = self._sock.send(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
